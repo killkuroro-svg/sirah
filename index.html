@@ -1,0 +1,530 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="1671.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Geeza Pro'}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'Geeza Pro'}
+    span.s3 {font: 12.0px Helvetica}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="id"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Sirah Nabawiyah Bagian Pertama - BUMI FITRAH INSTITUT&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Scheherazade+New:wght@400;700&amp;display=swap');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Amiri', serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #e3e8ff 0%, #fdf6e3 100%);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.arabic-text {font-family: 'Scheherazade New', serif; font-size: 1.2em; line-height: 1.8;}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.game-header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(120deg, #2b3a67 0%, #ffd700 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 20px rgba(0,0,0,.12);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stat-card {background: linear-gradient(120deg, #fdf6e3 0%, #e3e8ff 100%);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.correct-answer {background: linear-gradient(120deg, #c6f6d5 0%, #d1fae5 100%);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.wrong-answer {background: linear-gradient(120deg, #fee2e2 0%, #fef3c7 100%);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.achievement-badge {background: linear-gradient(120deg, #ffe066 0%, #fdf6e3 100%);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-backdrop {backdrop-filter: blur(8px); background-color: rgba(40, 54, 89, 0.7);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.answer-option:hover {background: linear-gradient(120deg, #e0e7ff 0%, #fdf6e3 100%);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.progress-bar {transition: width 0.8s cubic-bezier(0.65, 0, 0.35, 1);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.completion-modal-bg {background: linear-gradient(120deg, #e6ffe6 0%, #e3e8ff 100%);}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Responsive adjustments */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.arabic-text {font-size: 1.4em;}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="min-h-screen"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Header dan identitas sekolah --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="game-header text-white p-6 relative overflow-hidden z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="relative z-10 max-w-6xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-col items-center mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1 class="text-2xl font-bold text-white"&gt;BUMI FITRAH INSTITUT&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-white text-opacity-80 text-sm"&gt;"Menumbuhkan Fitrah, Membangun Peradaban"&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1 class="text-3xl md:text-4xl font-bold mb-2 floating"&gt;<span class="s1">📜</span> Sirah Nabawiyah Bagian Pertama&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-lg text-white text-opacity-90"&gt;Jelajahi perjalanan awal kehidupan Nabi Muhammad <span class="s2">ﷺ</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="arabic-text text-xl mt-2 text-white text-opacity-80"&gt;</p>
+<p dir="rtl" class="p2"><span class="s3"><span class="Apple-converted-space">                    </span></span>بِسْمِ<span class="s3"> </span>اللَّهِ<span class="s3"> </span>الرَّحْمَنِ<span class="s3"> </span>الرَّحِيمِ</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card bg-opacity-80"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold" id="score"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-sm"&gt;Skor&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card bg-opacity-80"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold" id="progress"&gt;0/11&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-sm"&gt;Bagian&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card bg-opacity-80"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold" id="achievements"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-sm"&gt;Prestasi&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card bg-opacity-80"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold" id="time"&gt;0:00&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-sm"&gt;Waktu&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mt-4 bg-white bg-opacity-30 rounded-full h-2.5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="progress-bar" class="progress-bar bg-yellow-400 h-2.5 rounded-full" style="width: 0%"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="container mx-auto px-4 py-8 max-w-6xl relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section class="bg-gradient-to-r from-blue-50 to-yellow-50 rounded-xl shadow-lg p-6 mb-8 border-l-4 border-blue-500 animate__animated animate__fadeIn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-xl font-bold text-gray-800 mb-3 flex items-center gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="bg-blue-100 text-blue-600 p-2 rounded-lg"&gt;<span class="s1">📋</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span&gt;Petunjuk Permainan&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ul class="text-gray-700 space-y-2 pl-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;li&gt;&lt;span class="text-amber-600"&gt;•&lt;/span&gt; Klik bagian yang aktif untuk memulai pembelajaran&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;li&gt;&lt;span class="text-amber-600"&gt;•&lt;/span&gt; Baca ringkasan sirah dengan seksama&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;li&gt;&lt;span class="text-amber-600"&gt;•&lt;/span&gt; Jawab pertanyaan untuk mendapatkan poin&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;li&gt;&lt;span class="text-amber-600"&gt;•&lt;/span&gt; Raih prestasi dengan jawaban benar berturut-turut&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Daftar bagian (sebagai "lokasi") --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="bagian-list" class="grid grid-cols-1 md:grid-cols-2 gap-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Akan diisi JS: tombol untuk tiap bagian --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Achievement Display --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="achievement-display" class="fixed top-20 right-4 px-4 py-2 rounded-lg shadow-lg hidden z-50 achievement-badge"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-center gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-2xl"&gt;<span class="s1">🏆</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="font-bold text-sm"&gt;Prestasi Baru!&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="achievement-text" class="text-xs"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Modal Story/Quiz --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="modal" class="fixed inset-0 modal-backdrop hidden items-center justify-center z-50 p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-gradient-to-r from-yellow-50 to-blue-50 rounded-xl md:rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto animate__animated animate__fadeInUp"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-gradient-to-r from-blue-700 to-yellow-500 text-white p-4 md:p-6 rounded-t-xl md:rounded-t-2xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex justify-between items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 id="modal-title" class="text-xl md:text-2xl font-bold"&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="closeModal()" class="text-white hover:text-gray-200 text-2xl md:text-3xl transition-colors"&gt;&amp;times;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="p-4 md:p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="modal-content" class="mb-6"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="quiz-section" class="hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gradient-to-r from-violet-50 to-blue-50 p-4 md:p-6 rounded-lg mb-4 border-2 border-purple-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-lg md:text-xl mb-4 text-purple-800 text-center" id="question"&gt;&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="options" class="space-y-3"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="quiz-feedback" class="mt-4 hidden"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button id="submit-answer" onclick="checkAnswer()" class="bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white px-6 py-3 rounded-lg font-bold text-base shadow-md transform transition-all duration-200 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Jawab Pertanyaan</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="continue-section" class="text-center hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="continueJourney()" class="bg-gradient-to-r from-blue-600 to-yellow-500 hover:from-blue-700 hover:to-yellow-600 text-white px-6 py-3 rounded-lg font-bold text-base shadow-md transform transition-all duration-200 hover:scale-105"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span><span class="s1">➡️</span> Lanjutkan</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Completion Modal --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="completion-modal" class="fixed inset-0 modal-backdrop hidden items-center justify-center z-50 p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="completion-modal-bg bg-white rounded-xl md:rounded-2xl shadow-2xl max-w-md w-full animate__animated animate__zoomIn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-gradient-to-r from-green-500 to-yellow-500 text-white p-6 md:p-8 rounded-t-xl md:rounded-t-2xl text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-6xl mb-4 floating"&gt;<span class="s1">🎉</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-2xl md:text-3xl font-bold mb-2"&gt;Barakallahu Fiik!&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-green-100 text-sm md:text-base"&gt;Anda telah menyelesaikan Sirah Nabawiyah Bagian Pertama!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="p-4 md:p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-2 gap-4 mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-green-50 p-4 rounded-lg text-center border-2 border-green-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-2xl md:text-3xl font-bold text-green-600" id="final-score"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-green-700 font-semibold text-sm md:text-base"&gt;Skor Akhir&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-blue-50 p-4 rounded-lg text-center border-2 border-blue-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-2xl md:text-3xl font-bold text-blue-600" id="final-time"&gt;0:00&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-blue-700 font-semibold text-sm md:text-base"&gt;Total Waktu&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="final-achievements" class="mb-6"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-yellow-50 p-4 rounded-lg mb-4 border-2 border-yellow-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-bold text-base md:text-lg mb-2 text-yellow-800 flex items-center gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="bg-yellow-100 text-yellow-600 p-1 rounded-md"&gt;<span class="s1">🌟</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span&gt;Pesan Inspiratif&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-yellow-700 italic text-sm md:text-base"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>"Belajar sirah berarti mengenal teladan dan rahmat Allah untuk seluruh manusia."</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex flex-col md:flex-row justify-center gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="restartGame()" class="bg-gradient-to-r from-green-600 to-yellow-500 hover:from-green-700 hover:to-yellow-600 text-white px-6 py-3 rounded-lg font-bold text-base shadow-md transform transition-all duration-200 hover:scale-105 flex-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span><span class="s1">🔄</span> Main Lagi</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- JS Game Logic --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Bagian Sirah Nabawiyah</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const bagianData = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'utusan-terakhir',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Nabi Muhammad <span class="s2">ﷺ</span>: Sang Utusan Terakhir',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi Muhammad <span class="s2">ﷺ</span> adalah utusan Allah <span class="s2">ﷻ</span> untuk seluruh manusia, berasal dari suku Quraisy keturunan Bani ‘Adnân, dan membawa agama Islam sebagai penutup seluruh ajaran kenabian.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Nabi Muhammad <span class="s2">ﷺ</span> berasal dari suku apa?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Bani Israel', 'Quraisy', 'Aus', 'Khazraj'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 1,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'nasab-dan-wafat-ayah',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Nasab Nabi <span class="s2">ﷺ</span> dan Wafatnya Ayah Beliau',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Ayah beliau <span class="s2">ﷺ</span> adalah ‘Abdullâh, ibunya Âminah, dan keduanya memiliki nasab yang bertemu pada Kilâb. Ayah beliau <span class="s2">ﷺ</span> wafat sebelum kelahiran Nabi <span class="s2">ﷺ</span>.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Di kota mana ayah Nabi <span class="s2">ﷺ</span> wafat?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Makkah', 'Madīnah', 'Syam', 'Taif'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 1,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'kelahiran-dan-penyusuan',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Kelahiran dan Masa Penyusuan Nabi <span class="s2">ﷺ</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi <span class="s2">ﷺ</span> lahir pada tahun Gajah, disusui oleh Tsuwaibah, kemudian oleh Halîmah as-Sa‘diyyah.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Siapa nama wanita yang menyusui Nabi <span class="s2">ﷺ</span> setelah ibunya dan Tsuwaibah?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Ummu Aiman', 'Halîmah as-Sa‘diyyah', 'Khadîjah', 'Fatimah binti Asad'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 1,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'wafat-ibu-dan-pengasuhan-awal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Wafatnya Ibu Nabi <span class="s2">ﷺ</span> dan Pengasuhan Awal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Ibu Nabi <span class="s2">ﷺ</span> wafat saat beliau berusia 6 tahun dan dimakamkan di Abwâ’. Setelah itu, Nabi <span class="s2">ﷺ</span> diasuh oleh Ummu Aiman.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Siapa yang mengasuh Nabi <span class="s2">ﷺ</span> setelah wafatnya ibunya?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Abu Thâlib', 'Ummu Aiman', 'Khadîjah', 'Halîmah'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 1,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'pendidikan-dan-wafat-kakek',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Pendidikan dan Wafatnya Kakek',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi <span class="s2">ﷺ</span> diasuh oleh kakeknya setelah wafatnya ibunya, lalu oleh pamannya Abu Thâlib setelah usia 8 tahun.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Siapa nama kakek Nabi <span class="s2">ﷺ</span> yang mengasuh beliau?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Abdul Muththalib', 'Abu Thâlib', 'Hasyim', 'Qushay'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 0,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'menggembala-dan-syam-1',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Menggembala Kambing dan Perjalanan ke Syam (Pertama)',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi <span class="s2">ﷺ</span> mengembala kambing sejak kecil dan ikut berdagang ke Syam, dilihat oleh pendeta Buhairâ yang mengetahui tanda-tanda kenabian beliau <span class="s2">ﷺ</span>.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Nama pendeta yang mengenali tanda kenabian Nabi <span class="s2">ﷺ</span> saat pertama ke Syam adalah?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Buhairâ', 'Nasthûrâ', 'Maisarah', 'Abu Lahab'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 0,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'syam-2',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Perjalanan Kedua ke Syam',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi <span class="s2">ﷺ</span> pergi ke Syam membawa dagangan Khadîjah, didampingi Maisarah, dan mendapat keuntungan besar.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Siapa yang mendampingi Nabi <span class="s2">ﷺ</span> dalam perjalanan dagang kedua ke Syam?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Maisarah', 'Buhairâ', 'Ali', 'Ummu Aiman'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 0,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'pernikahan-khadijah',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Pernikahan Nabi <span class="s2">ﷺ</span> dengan Khadîjah',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi <span class="s2">ﷺ</span> menikah dengan Khadîjah pada usia 25 tahun, dan hidup bersama selama 25 tahun tanpa menikah lagi.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Berapa usia Nabi <span class="s2">ﷺ</span> ketika menikah dengan Khadîjah?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['23 tahun', '25 tahun', '30 tahun', '40 tahun'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 1,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'hajar-aswad',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Peletakan Hajar Aswad',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi <span class="s2">ﷺ</span> memecahkan konflik peletakan Hajar Aswad dengan bijaksana, sehingga suku-suku Quraisy menerimanya.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Bagaimana Nabi <span class="s2">ﷺ</span> menyelesaikan perselisihan peletakan Hajar Aswad?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'Mengangkat sendiri Hajar Aswad',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'Membiarkan Quraisy berdebat',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'Mengusulkan semua pemuka suku mengangkat bersama di atas kain',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>'Meminta Abu Thâlib mengangkat'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 2,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'akhlak-sebelum-kenabian',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Akhlak dan Kehidupan Sebelum Kenabian',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Nabi <span class="s2">ﷺ</span> dikenal sebagai pribadi yang sangat mulia dan dijuluki Al-Amîn. Allah <span class="s2">ﷻ</span> menjaganya dari perbuatan jahiliyah sejak kecil.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Julukan masyarakat Makkah kepada Nabi <span class="s2">ﷺ</span> sebelum kenabian adalah?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Al-Mujtaba', 'Al-Amîn', 'Al-Mursyid', 'Al-Mukhtar'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 1,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'gua-hira',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Menyendiri di Gua Hirâ’',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ringkasan: 'Menjelang kenabian, Nabi <span class="s2">ﷺ</span> menyendiri dan beribadah di gua Hirâ’ mengikuti ajaran Nabi Ibrâhîm ‘alayhis-salâm.',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>question: 'Di gua apa Nabi <span class="s2">ﷺ</span> sering beribadah sebelum menerima wahyu?',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: ['Hirâ’', 'Tsur', 'Abwâ’', 'Qarnul Manazil'],</p>
+<p class="p1"><span class="Apple-converted-space">            </span>correct: 0,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>points: 10</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Game State</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const gameState = {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentBagian: 0,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>score: 0,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>achievements: 0,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>selectedAnswer: null,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>startTime: Date.now(),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>correctStreak: 0,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameTimer: null</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Render daftar bagian</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderBagianList() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const container = document.getElementById('bagian-list');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.innerHTML = '';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>bagianData.forEach((bagian, idx) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const btn = document.createElement('button');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.className = `rounded-xl shadow-lg p-6 flex flex-col items-start border-2 mb-2 transition-all duration-200 ${</p>
+<p class="p1"><span class="Apple-converted-space">                </span>idx === gameState.currentBagian ? 'bg-gradient-to-r from-yellow-50 to-blue-50 border-blue-500 animate__animated animate__pulse' : 'bg-white border-gray-200'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="font-bold text-xl mb-2"&gt;${idx + 1}. ${bagian.title}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-gray-600 text-sm mb-2"&gt;${bagian.ringkasan}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-xs px-3 py-1 rounded-full ${</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>idx &lt; gameState.currentBagian ? 'bg-emerald-200 text-emerald-800' : idx === gameState.currentBagian ? 'bg-yellow-200 text-yellow-800' : 'bg-gray-100 text-gray-400'</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>${idx &lt; gameState.currentBagian ? '<span class="s1">✅</span> Selesai' : idx === gameState.currentBagian ? '<span class="s1">▶️</span> Aktif' : '<span class="s1">⏳</span> Terkunci'}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.disabled = idx !== gameState.currentBagian;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.onclick = () =&gt; showBagian(idx);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>container.appendChild(btn);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showBagian(idx) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const bagian = bagianData[idx];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('modal-title').textContent = bagian.title;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('modal-content').innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-gradient-to-r from-yellow-50 to-blue-50 p-4 rounded-lg border-l-4 border-yellow-400 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4 class="font-bold text-lg mb-3 text-yellow-800"&gt;Ringkasan Bagian&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-700 leading-relaxed"&gt;${bagian.ringkasan}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Quiz</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('question').textContent = bagian.question;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const optionsContainer = document.getElementById('options');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>optionsContainer.innerHTML = '';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>bagian.options.forEach((option, i) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const div = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>div.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="selectAnswer(${i})" class="answer-option w-full flex items-center p-3 bg-white border-2 border-gray-200 rounded-lg cursor-pointer text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-6 h-6 rounded-full border-2 border-gray-300 flex items-center justify-center mr-3 option-circle"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="option-letter font-bold text-gray-500 text-sm"&gt;${String.fromCharCode(65 + i)}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="text-gray-800"&gt;${option}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>optionsContainer.appendChild(div);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('quiz-section').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('continue-section').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('quiz-feedback').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('submit-answer').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('submit-answer').disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('modal').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('modal').classList.add('flex');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.selectedAnswer = null;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function selectAnswer(idx) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.selectedAnswer = idx;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('submit-answer').disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Highlight</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const options = document.querySelectorAll('.answer-option');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>options.forEach((option, i) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const circle = option.querySelector('.option-circle');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const letter = option.querySelector('.option-letter');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (i === idx) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>option.classList.add('border-blue-400', 'bg-blue-50');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>circle.classList.add('bg-blue-500', 'border-blue-500');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>letter.classList.add('text-white');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>letter.classList.remove('text-gray-500');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>option.classList.remove('border-blue-400', 'bg-blue-50');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>circle.classList.remove('bg-blue-500', 'border-blue-500');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>letter.classList.remove('text-white');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>letter.classList.add('text-gray-500');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function checkAnswer() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const bagian = bagianData[gameState.currentBagian];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const isCorrect = gameState.selectedAnswer === bagian.correct;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const feedbackContainer = document.getElementById('quiz-feedback');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (isCorrect) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gameState.score += bagian.points;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gameState.correctStreak++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (gameState.correctStreak &gt;= 3) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>gameState.score += 5;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showAchievement('Streak Master! +5 bonus poin');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>gameState.achievements++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('score').textContent = gameState.score;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackContainer.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="correct-answer border-2 border-green-300 rounded-lg p-4 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-green-600 text-4xl mb-2"&gt;<span class="s1">✅</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-green-800 font-bold text-lg mb-1"&gt;Jawaban Benar!&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-green-700 mb-1"&gt;+${bagian.points} poin&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>${gameState.correctStreak &gt;= 3 ? '&lt;div class="text-yellow-600 font-bold text-sm"&gt;<span class="s1">🔥</span> Streak Bonus: +5 poin!&lt;/div&gt;' : ''}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-green-600 mt-2 text-sm italic"&gt;"Barakallahu fiik! Belajar sirah, meneladani Nabi."&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gameState.correctStreak = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackContainer.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="wrong-answer border-2 border-red-300 rounded-lg p-4 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-red-600 text-4xl mb-2"&gt;<span class="s1">❌</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-red-800 font-bold text-lg mb-1"&gt;Jawaban Kurang Tepat&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-red-700 mb-2 text-sm"&gt;Jawaban yang benar: &lt;strong&gt;${bagian.options[bagian.correct]}&lt;/strong&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-blue-600 text-sm italic"&gt;"Tidak apa-apa, terus belajar dan semangat!"&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>feedbackContainer.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('submit-answer').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('continue-section').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>updateProgress();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateProgress() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const progressPercent = ((gameState.currentBagian + 1) / bagianData.length) * 100;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('progress-bar').style.width = `${progressPercent}%`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('achievements').textContent = gameState.achievements;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('progress').textContent = `${gameState.currentBagian + 1}/${bagianData.length}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showAchievement(text) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const achievementDisplay = document.getElementById('achievement-display');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('achievement-text').textContent = text;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>achievementDisplay.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>achievementDisplay.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 3000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function continueJourney() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>closeModal();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.currentBagian++;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>updateProgress();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (gameState.currentBagian &lt; bagianData.length) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderBagianList();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>clearInterval(gameState.gameTimer);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showCompletionModal();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showCompletionModal() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const finalTime = Math.floor((Date.now() - gameState.startTime) / 1000);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const minutes = Math.floor(finalTime / 60);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const seconds = finalTime % 60;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('final-score').textContent = gameState.score;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('final-time').textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let achievementsList = [];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (gameState.score &gt;= 110) achievementsList.push('<span class="s1">🏆</span> Master Sirah');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (gameState.correctStreak &gt;= 3) achievementsList.push('<span class="s1">🔥</span> Streak Master');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (finalTime &lt; 400) achievementsList.push('<span class="s1">⚡</span> Speed Runner');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (gameState.score === 125) achievementsList.push('<span class="s1">💯</span> Perfect Score');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const achievementsContainer = document.getElementById('final-achievements');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (achievementsList.length &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>achievementsContainer.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-purple-50 p-4 rounded-lg border-2 border-purple-200 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="font-bold text-base mb-3 text-purple-800"&gt;<span class="s1">🏅</span> Prestasi yang Diraih&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-wrap gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>${achievementsList.map(a =&gt; `&lt;span class="bg-purple-200 text-purple-800 px-2 py-1 rounded-full text-xs"&gt;${a}&lt;/span&gt;`).join('')}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('completion-modal').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('completion-modal').classList.add('flex');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function closeModal() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('modal').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('modal').classList.remove('flex');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('quiz-feedback').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function restartGame() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.currentBagian = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.achievements = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.selectedAnswer = null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.correctStreak = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.startTime = Date.now();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (gameState.gameTimer) clearInterval(gameState.gameTimer);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('score').textContent = '0';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('progress').textContent = `0/${bagianData.length}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('achievements').textContent = '0';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('time').textContent = '0:00';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('progress-bar').style.width = '0%';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('completion-modal').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('completion-modal').classList.remove('flex');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>startTimer();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderBagianList();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function startTimer() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gameState.gameTimer = setInterval(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const elapsed = Math.floor((Date.now() - gameState.startTime) / 1000);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const minutes = Math.floor(elapsed / 60);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const seconds = elapsed % 60;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('time').textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Inisialisasi game</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.addEventListener('DOMContentLoaded', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>startTimer();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderBagianList();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>updateProgress();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Expose selectAnswer globally</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.selectAnswer = selectAnswer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
